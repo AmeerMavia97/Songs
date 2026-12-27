@@ -1,0 +1,65 @@
+[02-Oct-2025 06:46:07 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 06:46:07 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/ui_api.php(5): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 06:46:07 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 06:46:07 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/music_api.php(6): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:17 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:17 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/ui_api.php(5): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:17 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:17 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/music_api.php(6): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:20 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/music_api.php(6): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:20 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:09:20 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/ui_api.php(5): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:12:00 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:12:00 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/ui_api.php(5): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:12:00 Australia/Sydney] PHP Warning:  require(/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php): Failed to open stream: No such file or directory in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:12:00 Australia/Sydney] PHP Fatal error:  Uncaught Error: Failed opening required '/home/bitbarc8/karaokesongs/vendor/composer/../symfony/polyfill-mbstring/bootstrap.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/bitbarc8/karaokesongs/vendor/autoload.php(22): ComposerAutoloaderInitc970f1a266f43a2118de462ce989b839::getLoader()
+#2 /home/bitbarc8/karaokesongs/music_api.php(6): require_once('/home/bitbarc8/...')
+#3 {main}
+  thrown in /home/bitbarc8/karaokesongs/vendor/composer/autoload_real.php on line 41
+[02-Oct-2025 07:43:18 Australia/Sydney] MySQL Error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'year_confidence' in 'ORDER BY' (SQL: select `id`, `name`, `artist`, `genre`, `year`, `artist_type` as `artistType`, `sub_genre`, `year_type` from `karaoke` order by `year_confidence` asc limit 10 offset 0)
